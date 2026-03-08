@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https:; media-src * https: http:; script-src 'self'; style-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com">
+  <title>Lofi Player</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="controls">
+    <div class="station-row">
+      <label for="station">Station</label>
+      <select id="station" aria-label="Select station"></select>
+    </div>
+    <div class="play-wrap">
+      <div class="eq" id="eq" aria-hidden="true">
+        <div class="eq-bar" id="eqBar0"></div>
+        <div class="eq-bar" id="eqBar1"></div>
+        <div class="eq-bar" id="eqBar2"></div>
+        <div class="eq-bar" id="eqBar3"></div>
+        <div class="eq-bar" id="eqBar4"></div>
+        <div class="eq-bar" id="eqBar5"></div>
+        <div class="eq-bar" id="eqBar6"></div>
+        <div class="eq-bar" id="eqBar7"></div>
+        <div class="eq-bar" id="eqBar8"></div>
+        <div class="eq-bar" id="eqBar9"></div>
+        <div class="eq-bar" id="eqBar10"></div>
+        <div class="eq-bar" id="eqBar11"></div>
+      </div>
+      <button type="button" class="play-pause" id="playPause" title="Play / Pause" aria-label="Play or pause">▶</button>
+    </div>
+    <div class="volume-row">
+      <span class="vol-icon" id="volIcon" aria-hidden="true">◀</span>
+      <input type="range" id="volume" min="0" max="100" value="80" aria-label="Volume">
+    </div>
+    <div class="status" id="status">Loading…</div>
+  </div>
+  <audio id="audio" crossorigin="anonymous"></audio>
+  <script src="renderer.js"></script>
+</body>
+</html>

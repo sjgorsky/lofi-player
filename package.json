@@ -1,0 +1,32 @@
+{
+  "name": "lofi-player",
+  "version": "1.0.0",
+  "description": "Minimal Electron app that plays an MP3 stream with play/pause and volume",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --mac",
+    "build:dir": "electron-builder --mac --dir"
+  },
+  "keywords": ["electron", "audio", "stream"],
+  "author": "",
+  "license": "MIT",
+  "build": {
+    "appId": "com.lofi.player",
+    "productName": "Lofi Player",
+    "mac": {
+      "category": "public.app-category.music",
+      "extendInfo": {
+        "LSUIElement": false
+      }
+    },
+    "directories": {
+      "output": "dist"
+    },
+    "files": ["main.js", "preload.js", "index.html", "styles.css", "renderer.js", "assets/**/*"]
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1"
+  }
+}
